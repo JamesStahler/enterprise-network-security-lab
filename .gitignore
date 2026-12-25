@@ -1,0 +1,6 @@
+# Unverified original Packet Tracer binary: review and replace before publishing.
+packet-tracer/*.pkt
+# Local/raw archives and OS metadata
+*.zip
+.DS_Store
+Thumbs.db
