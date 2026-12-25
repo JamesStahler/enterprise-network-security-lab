@@ -1,3 +1,3 @@
-# Packet Tracer project — private review required
+# Packet Tracer project
 
-The included .pkt is the original user-provided saved simulation, renamed without modifying its bytes. It has not been opened or independently scanned inside Packet Tracer. It may contain a lab enable secret hash or other embedded state. Do not publish it until you complete the [publication checklist](../documentation/publication-checklist.md). The root .gitignore excludes this binary by default.
+The included `.pkt` is the original saved simulation, renamed without modifying its bytes. The project uses disposable lab-only credentials, as confirmed by the author. Its embedded configuration and metadata have not been independently scanned. Open it in an isolated Packet Tracer workspace; never reuse lab credentials in a real network. See the [credential hygiene checklist](../documentation/publication-checklist.md) before reusing or extending the lab.

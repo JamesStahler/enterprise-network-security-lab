@@ -150,9 +150,9 @@ The four active interfaces remained connected. All 20 unused FastEthernet interf
 - [Sanitized configuration guide](configurations/SW2-ACCESS.txt): reconstructed implementation commands from the documented lab, not a verbatim device export.
 - [Evidence inventory](documentation/evidence-index.md): all 33 submitted screenshots plus two original shutdown test captures.
 - [Publication checklist](documentation/publication-checklist.md): binary credential review and safe publication instructions.
-- `packet-tracer/enterprise-network-security-lab.pkt`: original saved simulator project, renamed without modifying bytes; **credential contents unverified, do not commit until reviewed**.
+- `packet-tracer/enterprise-network-security-lab.pkt`: original saved simulator project, renamed without modifying bytes; contains a disposable lab-only credential as confirmed by the author; the embedded configuration has not been independently scanned.
 
-To reproduce, open a new Packet Tracer workspace, add a Catalyst 2960 and four PCs, apply the configuration guide, connect and configure endpoints using the topology table, and repeat the verification commands. Alternatively open the included original project privately and follow the publication checklist. The configuration guide omits any original secret or hash; choose a new disposable lab-only secret if testing authentication. If rebuilding with new PCs, let sticky learning discover the new authorized MAC instead of copying the original simulated MAC.
+To reproduce, open a new Packet Tracer workspace, add a Catalyst 2960 and four PCs, apply the configuration guide, connect and configure endpoints using the topology table, and repeat the verification commands. Alternatively, download and open the included original project in an isolated Packet Tracer workspace. The configuration guide omits any original secret or hash; choose a new disposable lab-only secret if testing authentication. If rebuilding with new PCs, let sticky learning discover the new authorized MAC instead of copying the original simulated MAC.
 
 ## Scope and limitations
 

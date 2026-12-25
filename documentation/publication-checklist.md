@@ -1,14 +1,11 @@
-# Before publishing
+# Credential hygiene and publication checklist
 
-The repository ZIP contains the original Packet Tracer binary for private reproduction. It is renamed, not sanitized or modified. Packet Tracer is not available in the packaging environment, so its embedded running/startup configuration, console history, project metadata, and credential contents could not be independently inspected. The screenshots show an IOS Type 5 enable secret hash, and the original project may retain it. The original training password was intended to be disposable, but absence of additional or reused credentials cannot be verified.
+The author approved publication of the original simulator project and confirmed that its training credentials were disposable lab-only values. The `.pkt` is unchanged from the saved lab; its embedded running/startup configuration, console history, project metadata and credential contents have not been independently scanned. Visible password values and hashes were redacted from the screenshot evidence. No real or reused credentials should ever be placed in a public repository.
 
-**Do not upload the original ZIP wholesale into a public repository.** The supplied .gitignore excludes the original binary by default for command-line Git; browser drag-and-drop does not necessarily respect .gitignore.
+When extending or republishing this lab:
 
-1. Open the .pkt privately in Packet Tracer. Confirm the four intended PCs are connected; the rogue PC is disconnected. Review project metadata, device configurations, console history, user accounts and credentials on every device.
-2. On SW2-ACCESS, review running and startup configuration. Confirm no real/reused secrets, SNMP strings, keys or personal information. If there is any doubt, remove the secret with `no enable secret` in global config mode or replace it with a new disposable lab-only value that is never reused. Inspect any other credential-bearing settings. Removing the secret disables privileged-access password protection; disclose that change and do not use such a configuration outside the isolated lab. A replacement secret will still leave a hash in the saved project.
-3. Save using `copy running-config startup-config`; save a separate sanitized Packet Tracer project. Inspect again. If you cannot confidently rule out hidden sensitive state, rebuild a clean copy using the sanitized configuration guide without credentials.
-4. Verify expected functionality and record any differences from the historical screenshots. The screenshots are historical evidence of the original lab and are not proof of a newly sanitized binary.
-5. Remove the binary ignore rule only after you've reviewed and approved the replacement. Do not commit the raw input ZIP, originals of unredacted screenshots, or any credentials. If using the GitHub web uploader, manually omit the unverified original binary.
-6. Review README and screenshot evidence; commit the sanitized text and images. Start with a private repository if you want to review before going public.
-
-No GitHub repository has been created, pushed, or published by this packaging process.
+1. Open the project in Packet Tracer and confirm the intended endpoints, topology and switch configuration.
+2. Review device running and startup configurations, console history, project metadata, user accounts, keys and other credential-bearing settings. Use only new, disposable lab-only credentials, never production or personal credentials.
+3. Save configuration changes with `copy running-config startup-config` and separately save the `.pkt` project.
+4. Verify expected functionality and record differences from the historical screenshots. Historical evidence does not establish that a later modified binary has been tested.
+5. Review screenshots and text before committing; exclude raw unredacted captures and private archives. The `.gitignore` rule prevents newly added Packet Tracer binaries from being accidentally staged; the published original is intentionally tracked.

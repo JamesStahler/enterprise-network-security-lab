@@ -1,4 +1,4 @@
-# Unverified original Packet Tracer binary: review and replace before publishing.
+# Avoid accidentally staging additional Packet Tracer binaries; the published lab is intentionally tracked.
 packet-tracer/*.pkt
 # Local/raw archives and OS metadata
 *.zip
