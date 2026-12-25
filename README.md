@@ -162,4 +162,10 @@ This is a single-switch educational lab. The tests demonstrate behavior in Packe
 
 Cisco IOS CLI navigation · VLAN provisioning · Ethernet switching · IPv4 addressing · ARP/ICMP packet analysis · MAC address learning · switch port security · syslog interpretation · incident triage and recovery · Layer 1–3 troubleshooting · NVRAM persistence · technical documentation.
 
+## Related portfolio projects
+
+- [Active Directory Homelab](https://github.com/JamesStahler/active-directory-homelab) — Windows Server, DNS, domain joins, and identity administration.
+- [Cybersecurity & IT Project Collection](https://github.com/JamesStahler/soc-analyst-portfolio) — log analysis, Wireshark, Nmap, coursework, and Python simulations.
+- [Live portfolio](https://jamesstahler.github.io/cybersecurity-portfolio/)
+
 **Author:** James Stahler | [GitHub](https://github.com/JamesStahler)
